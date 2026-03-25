@@ -1,0 +1,35 @@
+@mixin box-sizing($box-model) {
+    -webkit-box-sizing: $box-model; // Safari <= 5
+    -moz-box-sizing: $box-model; // Firefox <= 19
+    box-sizing: $box-model;
+}
+
+@mixin transition(){
+  -webkit-transition: all ease-in-out 0.3s; 
+  -moz-transition: all ease-in-out 0.3s;
+  -ms-transition: all ease-in-out 0.3s;
+  -o-transition: all ease-in-out 0.3s;
+  transition: all ease-in-out 0.3s;
+}
+@mixin bg-cover($background-size:cover, $background-repeat:no-repeat,$background-position:top center)
+{
+    background-size: $background-size;
+    background-repeat: $background-repeat;
+    background-position: $background-position;
+} 
+
+@mixin breakpoint($size) {
+  @if $size == lg {
+    @media only screen and (max-width: 1699px) { @content; }
+  } @else if $size == dsk {
+    @media only screen and (max-width: 1499px) { @content; }
+  } @else if $size == tab-l {
+    @media only screen and (max-width: 1199px) { @content; }
+  } @else if $size == tab-p {
+    @media only screen and (max-width: 991px) { @content; }
+  } @else if $size == mb-l {
+    @media only screen and (max-width: 767px) { @content; }
+  }@else if $size == mb-p {
+    @media only screen and (max-width: 479px) { @content; }
+  }    
+}

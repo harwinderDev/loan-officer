@@ -1,0 +1,150 @@
+body
+{
+    font-family:$f-opanSans;
+    font-size:16px;
+    font-weight:normal;
+    color:$color-regular-text;
+    background-color: $white;
+    line-height: 1.3;
+    
+      @include breakpoint(dsk)
+    {
+        font-size:14px;
+    }
+}
+
+h1,h2,h3,h4,h5,h6,p
+{
+    margin: 0 0 15px;
+    padding: 0;
+}
+h1,h2,h3,h4,h5,h6
+{
+    font-weight: 500;
+    color: $color-primary-text;
+}
+h1
+{
+    font-size: 65px;
+    
+    @include breakpoint(lg)
+    {
+        font-size: 50px;
+    }
+    
+   @include breakpoint(dsk)
+    { 
+        font-size: 40px;
+    }
+    @include breakpoint(tab-l)
+    {
+        font-size: 35px;
+    }
+    @include breakpoint(tab-p)
+    {
+        font-size: 30px;
+    }
+     @include breakpoint(mb-p)
+    {
+        font-size: 25px;
+    }
+}
+h2
+{
+    font-size: 45px;
+    
+       @include breakpoint(lg)
+        {
+            font-size: 40px;
+        }
+
+       @include breakpoint(dsk)
+        {
+            font-size: 30px;
+        }
+    
+       @include breakpoint(tab-l)
+        {
+            font-size: 26px;
+        }
+        @include breakpoint(tab-p)
+        {
+            font-size: 24px;
+        }
+      @include breakpoint(mb-p)
+        {
+            font-size: 25px;
+        }
+} 
+h3
+{
+    font-size: 35px;
+    
+        @include breakpoint(lg)
+        {
+            font-size: 32px;
+        }
+
+       @include breakpoint(dsk)
+        {
+            font-size: 25px;
+        }
+        @include breakpoint(tab-l)
+        {
+            font-size: 22px;
+        }
+        @include breakpoint(tab-p)
+        {
+            font-size: 20px;
+        }
+}
+h4
+{
+    font-size: 28px;
+    
+         @include breakpoint(lg)
+        {
+            font-size: 25px;
+        }
+
+       @include breakpoint(dsk)
+        {
+            font-size: 20px;
+        }
+           @include breakpoint(tab-p)
+        {
+            font-size: 18px;
+        }
+}
+h5
+{
+    font-size: 22px;
+}
+h6
+{
+    font-size: 18px;
+}
+p
+{
+    line-height: 2;
+    
+        @include breakpoint(dsk)
+        {
+          line-height: 1.5; 
+        }
+}
+
+
+
+
+.primary-text
+{
+    color: $color-primary-text;
+}
+.grey-bg
+{
+    background-color: $color-grey-bg;
+}
+.l-normal {
+    line-height: normal;
+}

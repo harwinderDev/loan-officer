@@ -1,0 +1,91 @@
+.btn
+{
+    border-radius: 5px;
+    font-weight: 500;
+    @include transition(); 
+    border: 1px solid transparent;
+    padding: 4px 10px 7px;
+    font-size: 16px;
+    
+    @include breakpoint(dsk)
+    {
+        font-size: 14px;
+    }
+    
+    
+    &:hover
+    {
+        box-shadow: none;
+        outline: 0;
+    }
+    
+    &.btn_primary
+    { 
+        border-color: $color-primary-bg;
+        background-color: $color-primary-bg;
+        color:$white;
+        
+        &:hover,
+        &:focus,
+        &:active
+        {
+            border-color: lighten($color-primary-bg, 10% );
+            background-color: lighten($color-primary-bg, 10% );
+        }
+    }
+    
+    &.btn_secondary 
+    {
+        border-color: $color-secondary-bg;
+        background-color: $color-secondary-bg;
+        color:$white;
+        
+        &:hover,
+        &:focus,
+        &:active
+        {
+            border-color: darken($color-secondary-bg, 10% );
+            background-color: darken($color-secondary-bg, 10% );
+        }
+    }
+}
+
+.btn-lg
+{
+    min-width: 230px;
+    padding: 15px 30px;
+    font-size: 18px;
+    
+    @include breakpoint(lg)    
+    {
+            min-width: 200px;
+            padding: 10px 20px;
+    }
+    @include breakpoint(dsk)
+    {
+        min-width: 190px;
+        font-size: 16px;
+    }
+    
+     @include breakpoint(tab-l)
+    {
+        min-width: 160px;
+        font-size: 14px;
+    }
+     @include breakpoint(tab-p)
+    {
+        min-width: 130px;
+        padding: 5px 10px;
+    }
+}
+
+.link
+{
+    color: $color-primary-text;
+    font-weight: 500;
+    
+    &:hover
+    {
+        color: $black;
+    }
+}

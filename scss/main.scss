@@ -1,0 +1,33 @@
+/*
+ Project Name: AAG;
+ Frontend Developer - Harwinder Singh
+*/
+
+//#Custom fonts
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap');
+
+//#Vendor
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css');
+
+//Helpers
+@import 'helpers/mixins';   
+@import 'helpers/variable';
+
+//#Reset
+@import 'base/reset';
+@import 'base/typography';
+
+//#Component
+@import 'components/buttons';
+ 
+//Layouts
+@import 'layouts/header';  
+@import 'layouts/footer';
+@import 'layouts/style';      
+
+
+//#pages 
+@import 'pages/home'; 
+@import 'pages/about'; 

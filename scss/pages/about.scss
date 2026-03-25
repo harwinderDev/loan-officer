@@ -1,0 +1,65 @@
+
+.section-banner
+{
+    min-height: 200px;
+    @include bg-cover();
+    
+    .banner-content
+    {
+        max-width: 550px;
+    }
+}
+.section-what-we
+{
+    background-color:$color-light-blue-bg;
+}
+.why-list-wrap
+{
+    margin: 50px 0 0;
+} 
+
+.what-we-list 
+{
+    
+     @include breakpoint(tab-p)
+        {
+            margin-top: 20px;
+        }  
+    &:not(:last-child)
+    { 
+        margin-bottom: 80px;
+        
+        @include breakpoint(tab-p)
+        {
+            margin-bottom: 0;
+        }  
+    } 
+    
+    .sub-title
+    {
+        margin-bottom: 50px;
+    }   
+    
+    .row
+    {
+        justify-content: center;
+    }
+}
+
+
+.contact-map
+{
+    iframe
+    {
+        width: 100%;
+        height: 350px;
+    }
+}
+
+.equiery-sol-content
+{
+    li:not(:last-child)
+    {
+        margin-bottom: 10px;
+    }
+}
